@@ -1,0 +1,3442 @@
+[
+  {
+    "id": "0082756141",
+    "nisn": "0082756141",
+    "nis": "13470",
+    "name": "ARUM ZULYA MAWARNI",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "3085526353",
+    "nisn": "3085526353",
+    "nis": "13475",
+    "name": "ASYIFA RAMLI",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081089768",
+    "nisn": "0081089768",
+    "nis": "14186",
+    "name": "ATHIYA ZAHRATUSSHITA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089826367",
+    "nisn": "0089826367",
+    "nis": "13489",
+    "name": "BINTANG ZACKY ALDIANSYAH",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086895602",
+    "nisn": "0086895602",
+    "nis": "13499",
+    "name": "CINTA AULIA ANNISA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082338901",
+    "nisn": "0082338901",
+    "nis": "13503",
+    "name": "DAFFINA ZALIKHA SUSENO",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085968969",
+    "nisn": "0085968969",
+    "nis": "13507",
+    "name": "DERA ELFRANITA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083899469",
+    "nisn": "0083899469",
+    "nis": "13509",
+    "name": "DEWI SRI ZAHRA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082918145",
+    "nisn": "0082918145",
+    "nis": "13510",
+    "name": "DEYNA MEISY NUR AFRAH",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0089092268",
+    "nisn": "0089092268",
+    "nis": "13534",
+    "name": "FAHRI JOAN CARLOS",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081283458",
+    "nisn": "0081283458",
+    "nis": "13549",
+    "name": "FINA SHINTA BELLA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087440881",
+    "nisn": "0087440881",
+    "nis": "13556",
+    "name": "FITRI ARGITA",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0087783869",
+    "nisn": "0087783869",
+    "nis": "13562",
+    "name": "GIEZTHA ALMAQ FHIRA REMONICA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086659073",
+    "nisn": "0086659073",
+    "nis": "14197",
+    "name": "GRACE MIKHA DIAN ERLINA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086230863",
+    "nisn": "0086230863",
+    "nis": "13574",
+    "name": "HENDRI PRATAMA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089401465",
+    "nisn": "0089401465",
+    "nis": "13580",
+    "name": "IMELDA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074968383",
+    "nisn": "0074968383",
+    "nis": "13586",
+    "name": "INDAH WULANDARI",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085382041",
+    "nisn": "0085382041",
+    "nis": "13593",
+    "name": "JENI RATNASARI",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088628910",
+    "nisn": "0088628910",
+    "nis": "13595",
+    "name": "JESICA CELSIA ARBI",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087785696",
+    "nisn": "0087785696",
+    "nis": "13612",
+    "name": "LOUIS MARIE EVIANA",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084506568",
+    "nisn": "0084506568",
+    "nis": "13634",
+    "name": "MASYITA FIRYANI BENYAL",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085402645",
+    "nisn": "0085402645",
+    "nis": "13636",
+    "name": "MEI JUNITA SALSABILA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0073654521",
+    "nisn": "0073654521",
+    "nis": "13677",
+    "name": "NAYLA NURUL AZIZAH",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0073618093",
+    "nisn": "0073618093",
+    "nis": "13678",
+    "name": "NELISA PRATIWI",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081667789",
+    "nisn": "0081667789",
+    "nis": "13682",
+    "name": "NINDI PUTRI LESTARI",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081954579",
+    "nisn": "0081954579",
+    "nis": "13704",
+    "name": "RAISAL HILMI",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085284766",
+    "nisn": "0085284766",
+    "nis": "13708",
+    "name": "RASYA MAULIDA ANANTA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089669856",
+    "nisn": "0089669856",
+    "nis": "13709",
+    "name": "RAYNA VELISYA MAYSARY",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083659095",
+    "nisn": "0083659095",
+    "nis": "13711",
+    "name": "REFTA KAMILA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082336850",
+    "nisn": "0082336850",
+    "nis": "13720",
+    "name": "RIFA NURALISHA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0079454695",
+    "nisn": "0079454695",
+    "nis": "13724",
+    "name": "RISKI DEVINA VIDYAWATI",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076154015",
+    "nisn": "0076154015",
+    "nis": "13739",
+    "name": "SALSABILLA NOOR ALDA",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084884456",
+    "nisn": "0084884456",
+    "nis": "13741",
+    "name": "SASTRA FAJARWATI HAKIM",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088758298",
+    "nisn": "0088758298",
+    "nis": "13751",
+    "name": "SHALSYA BELLA BALKIS",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082977918",
+    "nisn": "0082977918",
+    "nis": "13766",
+    "name": "TALESHA",
+    "class": "XII.1",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083770326",
+    "nisn": "0083770326",
+    "nis": "13771",
+    "name": "TIARA RATU HALIMAH",
+    "class": "XII.1",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086147558",
+    "nisn": "0086147558",
+    "nis": "14187",
+    "name": "ADELIA KHANSA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0093671915",
+    "nisn": "0093671915",
+    "nis": "13436",
+    "name": "ADINDA DWI MEILIA",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084151146",
+    "nisn": "0084151146",
+    "nis": "13446",
+    "name": "AHMAD RIO PRAMANA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084406472",
+    "nisn": "0084406472",
+    "nis": "13474",
+    "name": "ASYFA NUR FARIHA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0077887310",
+    "nisn": "0077887310",
+    "nis": "13490",
+    "name": "BRIGITA GEA INDRIYANTI",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083501377",
+    "nisn": "0083501377",
+    "nis": "13495",
+    "name": "CHEYSA AUFA ADER RIAS",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081372117",
+    "nisn": "0081372117",
+    "nis": "13505",
+    "name": "DELPIANI UFAIRAH SENDRINALINI",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083502158",
+    "nisn": "0083502158",
+    "nis": "13506",
+    "name": "DENTA FAHZRI RIZKINDA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083054917",
+    "nisn": "0083054917",
+    "nis": "13538",
+    "name": "FAREN TAUFIQ FIRMANSYAH",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0094111864",
+    "nisn": "0094111864",
+    "nis": "13542",
+    "name": "FATIH HAIDAR RAYYIS",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085147665",
+    "nisn": "0085147665",
+    "nis": "13550",
+    "name": "FIONA RARA HAFIDZAH",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084671671",
+    "nisn": "0084671671",
+    "nis": "13557",
+    "name": "FITRI OKTARIA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084754179",
+    "nisn": "0084754179",
+    "nis": "13568",
+    "name": "HAFIZ ROKHA AZZUHRI",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0075315850",
+    "nisn": "0075315850",
+    "nis": "13571",
+    "name": "HANIFAH DESVIHANIM",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0093195167",
+    "nisn": "0093195167",
+    "nis": "13573",
+    "name": "HANUM FATIKHA GAZA",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082621399",
+    "nisn": "0082621399",
+    "nis": "13578",
+    "name": "ILHAM FAJAR AZHARI",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0078747118",
+    "nisn": "0078747118",
+    "nis": "13587",
+    "name": "INDRI HOLIPA TUNNISAR",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084414656",
+    "nisn": "0084414656",
+    "nis": "13602",
+    "name": "KEYNA JASMINE AVICENNA",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086459503",
+    "nisn": "0086459503",
+    "nis": "13611",
+    "name": "LAURENCIA EVA AMELIA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089302464",
+    "nisn": "0089302464",
+    "nis": "13619",
+    "name": "M. FARID FADLURRAHMAN",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074662955",
+    "nisn": "0074662955",
+    "nis": "13631",
+    "name": "MARIA GRESIA GALUH HARTIKANINGSIH",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089601336",
+    "nisn": "0089601336",
+    "nis": "13645",
+    "name": "MUHAMMAD AKBAR FIRDAUS",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082901796",
+    "nisn": "0082901796",
+    "nis": "13661",
+    "name": "MUTIARA APRILLYA SALSABILLAH",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084284195",
+    "nisn": "0084284195",
+    "nis": "13665",
+    "name": "NABILAH RATU SAKHI",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085959444",
+    "nisn": "0085959444",
+    "nis": "13671",
+    "name": "NAHYA MAULIKA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085961303",
+    "nisn": "0085961303",
+    "nis": "13679",
+    "name": "NI NYOMAN VIRLA APRILIA",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084401412",
+    "nisn": "0084401412",
+    "nis": "13694",
+    "name": "PANJI PRATAMA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086406774",
+    "nisn": "0086406774",
+    "nis": "13696",
+    "name": "PUTERI AULIA",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084875868",
+    "nisn": "0084875868",
+    "nis": "13697",
+    "name": "QEISYA RAMA DITA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082457738",
+    "nisn": "0082457738",
+    "nis": "13702",
+    "name": "RAHMA AULIASARI",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087690349",
+    "nisn": "0087690349",
+    "nis": "13752",
+    "name": "SHEBIKA AUBINAFA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0078350090",
+    "nisn": "0078350090",
+    "nis": "13759",
+    "name": "SINDI DWI EFRYLIA",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084556390",
+    "nisn": "0084556390",
+    "nis": "13781",
+    "name": "WIHARNI EKA PRATIWI",
+    "class": "XII.2",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085410053",
+    "nisn": "0085410053",
+    "nis": "13787",
+    "name": "ZESSICA APRILIA",
+    "class": "XII.2",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081857596",
+    "nisn": "0081857596",
+    "nis": "13448",
+    "name": "AIDA LUTHFI SYLVIA",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083057642",
+    "nisn": "0083057642",
+    "nis": "13791",
+    "name": "ALDO SAPUTRA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082360321",
+    "nisn": "0082360321",
+    "nis": "13462",
+    "name": "ANISA DWI CAHYANI",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072740453",
+    "nisn": "0072740453",
+    "nis": "13464",
+    "name": "ARESTA CIA ROTEXA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089320928",
+    "nisn": "0089320928",
+    "nis": "13469",
+    "name": "ARUM MAR'ATU WAKHIDAH",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086576745",
+    "nisn": "0086576745",
+    "nis": "13479",
+    "name": "AYU LADY LESTARI",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086255081",
+    "nisn": "0086255081",
+    "nis": "13483",
+    "name": "BIANCA NADINE CALLYSTA",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076251226",
+    "nisn": "0076251226",
+    "nis": "13488",
+    "name": "BINTANG REYISYHA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089407304",
+    "nisn": "0089407304",
+    "nis": "13493",
+    "name": "CHARISSA ARISTA SAPUTRI",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083792791",
+    "nisn": "0083792791",
+    "nis": "13504",
+    "name": "DELFIA DARA DETA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084681497",
+    "nisn": "0084681497",
+    "nis": "13564",
+    "name": "GISELA ANJANI",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087165800",
+    "nisn": "0087165800",
+    "nis": "13575",
+    "name": "HEVINA ZULFA SHOFIANA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085034645",
+    "nisn": "0085034645",
+    "nis": "13576",
+    "name": "ICA NURUL AZKIYA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082917695",
+    "nisn": "0082917695",
+    "nis": "13599",
+    "name": "KEISHA ARISKA SYIFA",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086141505",
+    "nisn": "0086141505",
+    "nis": "13627",
+    "name": "M.FAREL AS'SYFA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081485605",
+    "nisn": "0081485605",
+    "nis": "13638",
+    "name": "MELINDA CLAUDIA SYAFIRA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081061074",
+    "nisn": "0081061074",
+    "nis": "13640",
+    "name": "MIFTAKHUL KHOIRULDINA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072596231",
+    "nisn": "0072596231",
+    "nis": "13650",
+    "name": "MUHAMMAD FAIZ NAUFAL",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0094773653",
+    "nisn": "0094773653",
+    "nis": "13662",
+    "name": "MUTIARA SALSA DHIYANTI",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086811188",
+    "nisn": "0086811188",
+    "nis": "13664",
+    "name": "NABILA MARTA SEKAR ARUM",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072575501",
+    "nisn": "0072575501",
+    "nis": "13680",
+    "name": "NIA ARDANIASIH",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084189159",
+    "nisn": "0084189159",
+    "nis": "13710",
+    "name": "RAYSA SYIFA SALSABILA",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071656696",
+    "nisn": "0071656696",
+    "nis": "13715",
+    "name": "REVALIA AMANDA SALSABILA",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071779560",
+    "nisn": "0071779560",
+    "nis": "13735",
+    "name": "SABILA FITRI ANDARA",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089351955",
+    "nisn": "0089351955",
+    "nis": "13747",
+    "name": "SEPTIANA RAMADHANI",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088604604",
+    "nisn": "0088604604",
+    "nis": "13753",
+    "name": "SHEIRA AYU ANDINI",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081283960",
+    "nisn": "0081283960",
+    "nis": "13756",
+    "name": "SIDNEY ASTRELA EDA CELESTA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083561204",
+    "nisn": "0083561204",
+    "nis": "13757",
+    "name": "SILVANA CINTA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082488474",
+    "nisn": "0082488474",
+    "nis": "13764",
+    "name": "SYAIFUDIN ZUHRI",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084603616",
+    "nisn": "0084603616",
+    "nis": "13769",
+    "name": "THIRZA ARNINDYA",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072331878",
+    "nisn": "0072331878",
+    "nis": "13770",
+    "name": "TIA RAHAYU",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088989602",
+    "nisn": "0088989602",
+    "nis": "13774",
+    "name": "VEZA RIANI PUTRI",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088577060",
+    "nisn": "0088577060",
+    "nis": "13780",
+    "name": "WAYAN SANDAT",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072675085",
+    "nisn": "0072675085",
+    "nis": "13782",
+    "name": "YOHANA DEVI SETIAWATI",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081884632",
+    "nisn": "0081884632",
+    "nis": "13785",
+    "name": "YUSUF ADI SAPUTRA",
+    "class": "XII.3",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082501228",
+    "nisn": "0082501228",
+    "nis": "13786",
+    "name": "ZAHRA TUSITA",
+    "class": "XII.3",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082045048",
+    "nisn": "0082045048",
+    "nis": "13438",
+    "name": "ADIS AUDYA AZAHRA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082507834",
+    "nisn": "0082507834",
+    "nis": "13452",
+    "name": "ALMA CHORRYZA",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0085025994",
+    "nisn": "0085025994",
+    "nis": "13456",
+    "name": "ALYA AZKA RAMEYZA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082622608",
+    "nisn": "0082622608",
+    "nis": "13478",
+    "name": "AULIA FAHRIZA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083105017",
+    "nisn": "0083105017",
+    "nis": "13494",
+    "name": "CHELSHE ADELIA PUTRI",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086615216",
+    "nisn": "0086615216",
+    "nis": "13496",
+    "name": "CHINDO AUNILA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082261356",
+    "nisn": "0082261356",
+    "nis": "13501",
+    "name": "COSY GANIY FARISA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072856828",
+    "nisn": "0072856828",
+    "nis": "13523",
+    "name": "DYAH FITRI AYUNINGTYAS",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0078501673",
+    "nisn": "0078501673",
+    "nis": "13545",
+    "name": "FERDI PRASETIA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085936764",
+    "nisn": "0085936764",
+    "nis": "13560",
+    "name": "GHIATSA ADIBA PUTRI",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076111431",
+    "nisn": "0076111431",
+    "nis": "13563",
+    "name": "GINA FITRIA HAPSARI PALUPI",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0078867094",
+    "nisn": "0078867094",
+    "nis": "13591",
+    "name": "JEHAN RAMADANI",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071058289",
+    "nisn": "0071058289",
+    "nis": "14189",
+    "name": "KAISYA ZAHRIA RAMADHANI",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082237939",
+    "nisn": "0082237939",
+    "nis": "13601",
+    "name": "KELVIN APRIANDA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086247277",
+    "nisn": "0086247277",
+    "nis": "13610",
+    "name": "LATIFA KHUSNUL KHOTIMAH",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0078411200",
+    "nisn": "0078411200",
+    "nis": "13614",
+    "name": "LULUK MUTHOHAROH",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085813906",
+    "nisn": "0085813906",
+    "nis": "13620",
+    "name": "M. FARROS ISHAQ",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085050027",
+    "nisn": "0085050027",
+    "nis": "13623",
+    "name": "M. IQBAL BAGAS KARA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0075047912",
+    "nisn": "0075047912",
+    "nis": "13626",
+    "name": "M. ZEMA BASMAR",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088232519",
+    "nisn": "0088232519",
+    "nis": "13632",
+    "name": "MARLAINA LAURA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089709020",
+    "nisn": "0089709020",
+    "nis": "13633",
+    "name": "MARSYA ADELLYA HAFIFA",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0084812936",
+    "nisn": "0084812936",
+    "nis": "13658",
+    "name": "MUHAMMAD SEINA ARBANSYA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0073159798",
+    "nisn": "0073159798",
+    "nis": "13668",
+    "name": "NADILA",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088573591",
+    "nisn": "0088573591",
+    "nis": "13670",
+    "name": "NADYA ADELLIA",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0072550254",
+    "nisn": "0072550254",
+    "nis": "13672",
+    "name": "NAJA FADILLAH SONNA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0073501951",
+    "nisn": "0073501951",
+    "nis": "13676",
+    "name": "NAYLA AYU SALSABILA",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0091559022",
+    "nisn": "0091559022",
+    "nis": "13685",
+    "name": "NOVI LIZA AZAHRI",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089935099",
+    "nisn": "0089935099",
+    "nis": "13686",
+    "name": "NUR SABILA INDAH",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0073562492",
+    "nisn": "0073562492",
+    "nis": "13690",
+    "name": "OLIVIA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085664663",
+    "nisn": "0085664663",
+    "nis": "13728",
+    "name": "RISYA AIDA SETIANI",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089163952",
+    "nisn": "0089163952",
+    "nis": "13734",
+    "name": "RONALD RAMADHAN",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0067256873",
+    "nisn": "0067256873",
+    "nis": "14196",
+    "name": "ROYBIN ALANSO",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088257596",
+    "nisn": "0088257596",
+    "nis": "13740",
+    "name": "SARAH ASSAJIDA",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0086667539",
+    "nisn": "0086667539",
+    "nis": "13742",
+    "name": "SATIYA JUNENDA",
+    "class": "XII.4",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088104927",
+    "nisn": "0088104927",
+    "nis": "13754",
+    "name": "SHEIRA DIAS NADILA",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071084801",
+    "nisn": "0071084801",
+    "nis": "13776",
+    "name": "WAFIQA ADHA KHOIRUNISA",
+    "class": "XII.4",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0084709598",
+    "nisn": "0084709598",
+    "nis": "13433",
+    "name": "ABDI NOLAN AL FATHIR",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089768405",
+    "nisn": "0089768405",
+    "nis": "13434",
+    "name": "ABY ARGA PERMANA",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0077622730",
+    "nisn": "0077622730",
+    "nis": "13444",
+    "name": "AHMAD FAUZI",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0073594513",
+    "nisn": "0073594513",
+    "nis": "13451",
+    "name": "ALLIYA PERMATA ASHAR",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074387168",
+    "nisn": "0074387168",
+    "nis": "13460",
+    "name": "ANINDA FITRI",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082017811",
+    "nisn": "0082017811",
+    "nis": "13465",
+    "name": "ARIEF WIJAKSONO",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087501350",
+    "nisn": "0087501350",
+    "nis": "13482",
+    "name": "BALKIS INAYAH SALSABILA",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089253643",
+    "nisn": "0089253643",
+    "nis": "13500",
+    "name": "CIPTA JAGAT RANGKUTI",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088574221",
+    "nisn": "0088574221",
+    "nis": "13511",
+    "name": "DIAH NURMALASARI",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089917350",
+    "nisn": "0089917350",
+    "nis": "13514",
+    "name": "DIANA ADIWIDYA PUTRI",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072908223",
+    "nisn": "0072908223",
+    "nis": "13516",
+    "name": "DISCA LIU LIA",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0079216582",
+    "nisn": "0079216582",
+    "nis": "13540",
+    "name": "FASKAL RAMADHAN",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0078163446",
+    "nisn": "0078163446",
+    "nis": "13569",
+    "name": "HAIKAL DICKY DWI JAYA",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074589517",
+    "nisn": "0074589517",
+    "nis": "13577",
+    "name": "IKHWAN ERDIWINATA",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085629562",
+    "nisn": "0085629562",
+    "nis": "13579",
+    "name": "IMAM ARSYA",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082234229",
+    "nisn": "0082234229",
+    "nis": "13600",
+    "name": "KEISYA SYAHID FEBRIANI",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0095190726",
+    "nisn": "0095190726",
+    "nis": "13609",
+    "name": "KINANTI SETIA ANGGRAENI",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071170832",
+    "nisn": "0071170832",
+    "nis": "13618",
+    "name": "M. FAHRI RIDUAN",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072354357",
+    "nisn": "0072354357",
+    "nis": "13621",
+    "name": "M. GILANG RAMADHAN",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083457805",
+    "nisn": "0083457805",
+    "nis": "13625",
+    "name": "M. YUSUF AL JABAR",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081053858",
+    "nisn": "0081053858",
+    "nis": "13628",
+    "name": "M.RAHEXSA FREDERIKO PUTRA",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082278759",
+    "nisn": "0082278759",
+    "nis": "13641",
+    "name": "MIKHAIL MUHAMMAD",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081069336",
+    "nisn": "0081069336",
+    "nis": "13642",
+    "name": "MOULY FITRIA NOMAYRA",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089073603",
+    "nisn": "0089073603",
+    "nis": "13647",
+    "name": "MUHAMMAD BIMO PUTRA RIYANTO",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085341308",
+    "nisn": "0085341308",
+    "nis": "13695",
+    "name": "PARLITA DANIYATI",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074254882",
+    "nisn": "0074254882",
+    "nis": "13703",
+    "name": "RAHMAH AVIVA AZZAHRA",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076676912",
+    "nisn": "0076676912",
+    "nis": "13707",
+    "name": "RASYA ATHA GANDI",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087482778",
+    "nisn": "0087482778",
+    "nis": "13721",
+    "name": "RIFA RIANSYAH ADHITIA PUTRA",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081449703",
+    "nisn": "0081449703",
+    "nis": "13733",
+    "name": "ROFII ALGHOFARI",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089368030",
+    "nisn": "0089368030",
+    "nis": "13744",
+    "name": "SELI AGUSTINA",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076345011",
+    "nisn": "0076345011",
+    "nis": "13762",
+    "name": "SYAFIRA QHISA WULANDARI",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088876427",
+    "nisn": "0088876427",
+    "nis": "13767",
+    "name": "TASYA NURFADILA",
+    "class": "XII.5",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089123374",
+    "nisn": "0089123374",
+    "nis": "13768",
+    "name": "TEGAR WIRATAMA",
+    "class": "XII.5",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085077093",
+    "nisn": "0085077093",
+    "nis": "13432",
+    "name": "A. DAFA MUZAQI",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "00838841256",
+    "nisn": "00838841256",
+    "nis": "13440",
+    "name": "ADITYO AZRY NUGROHO",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0078707987",
+    "nisn": "0078707987",
+    "nis": "13445",
+    "name": "AHMAD RAFFI",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085650827",
+    "nisn": "0085650827",
+    "nis": "13447",
+    "name": "AHMAD ZAKY",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085710516",
+    "nisn": "0085710516",
+    "nis": "13458",
+    "name": "ANESA DEA AURA",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088487649",
+    "nisn": "0088487649",
+    "nis": "13461",
+    "name": "ANIS HAFIFAH",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074093692",
+    "nisn": "0074093692",
+    "nis": "13477",
+    "name": "ATINA",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084669069",
+    "nisn": "0084669069",
+    "nis": "13498",
+    "name": "CINTA AGUSTIN LESTARI",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083430107",
+    "nisn": "0083430107",
+    "nis": "13520",
+    "name": "DONA OLIVIA JUNITA",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076062760",
+    "nisn": "0076062760",
+    "nis": "13525",
+    "name": "EFFRILA ARTHA MECHA PUTRI",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085188429",
+    "nisn": "0085188429",
+    "nis": "13528",
+    "name": "ELYZA DEWI KUSUMA",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086287110",
+    "nisn": "0086287110",
+    "nis": "13536",
+    "name": "FAQIH AZKA",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086441049",
+    "nisn": "0086441049",
+    "nis": "13539",
+    "name": "FARRAS AFIF AR RAZAN",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0093171553",
+    "nisn": "0093171553",
+    "nis": "13543",
+    "name": "FEBBY TRI ANDITA",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082662325",
+    "nisn": "0082662325",
+    "nis": "13553",
+    "name": "FIRDAUS PRASETYO",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087953107",
+    "nisn": "0087953107",
+    "nis": "13554",
+    "name": "FIRDHA AGUSTINA",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076767092",
+    "nisn": "0076767092",
+    "nis": "13585",
+    "name": "INDAH PERMATA SARI",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084713010",
+    "nisn": "0084713010",
+    "nis": "13608",
+    "name": "KHOLIZATUL NUR LAYLY",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083310514",
+    "nisn": "0083310514",
+    "nis": "13622",
+    "name": "M. ICHSANUDDIN YUSUF",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088311099",
+    "nisn": "0088311099",
+    "nis": "13653",
+    "name": "MUHAMMAD LOGA HERNANDA",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081184151",
+    "nisn": "0081184151",
+    "nis": "13666",
+    "name": "NABILLA GITA MAULIA",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089738703",
+    "nisn": "0089738703",
+    "nis": "13669",
+    "name": "NADINE RAHMAWATI",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0073953628",
+    "nisn": "0073953628",
+    "nis": "13683",
+    "name": "NISA RAMADHANI",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084810470",
+    "nisn": "0084810470",
+    "nis": "14188",
+    "name": "NURKHOLIS MAULANA",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076376260",
+    "nisn": "0076376260",
+    "nis": "13689",
+    "name": "OKTAVIAN EKA RAMADHAN",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076229287",
+    "nisn": "0076229287",
+    "nis": "13692",
+    "name": "OLIVYA CHARSEDIRA",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089304437",
+    "nisn": "0089304437",
+    "nis": "13718",
+    "name": "RHEISYA NINGRUM CHANTIKA",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072195773",
+    "nisn": "0072195773",
+    "nis": "13722",
+    "name": "RIO",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086147541",
+    "nisn": "0086147541",
+    "nis": "13730",
+    "name": "RIZKI WARDANI",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0063389233",
+    "nisn": "0063389233",
+    "nis": "13738",
+    "name": "SAKA JAGAD",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087115711",
+    "nisn": "0087115711",
+    "nis": "13746",
+    "name": "SEPTIA RAMADANI",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082747109",
+    "nisn": "0082747109",
+    "nis": "13755",
+    "name": "SHELI ARBA'A",
+    "class": "XII.6",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071741970",
+    "nisn": "0071741970",
+    "nis": "13763",
+    "name": "SYAHRIAL DIONSA",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087580891",
+    "nisn": "0087580891",
+    "nis": "13765",
+    "name": "SYARIFAH INTAN CAHAYA AL HADAD",
+    "class": "XII.6",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084581945",
+    "nisn": "0084581945",
+    "nis": "13435",
+    "name": "ADILA KURNIA PUTRI",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082936524",
+    "nisn": "0082936524",
+    "nis": "13442",
+    "name": "AGTA PUSPITA MAHARANI",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0079867799",
+    "nisn": "0079867799",
+    "nis": "13450",
+    "name": "ALDESTRA FATAMA FIMI",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081677250",
+    "nisn": "0081677250",
+    "nis": "13492",
+    "name": "CARINE AURELIA HANOLA",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083520805",
+    "nisn": "0083520805",
+    "nis": "13502",
+    "name": "DAFFA ADLI FERDINAND",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0079063890",
+    "nisn": "0079063890",
+    "nis": "13508",
+    "name": "DESITA NOVINZA",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0078580579",
+    "nisn": "0078580579",
+    "nis": "13512",
+    "name": "DIAH RETNO PALUPI",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085024114",
+    "nisn": "0085024114",
+    "nis": "13526",
+    "name": "ELGA REZA",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084636606",
+    "nisn": "0084636606",
+    "nis": "13529",
+    "name": "ENGGI LAURA",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074560694",
+    "nisn": "0074560694",
+    "nis": "13546",
+    "name": "FERNANDO HANANTA PUTRA",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071159730",
+    "nisn": "0071159730",
+    "nis": "13565",
+    "name": "GUMILANG GANTA NIEYAN",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089675487",
+    "nisn": "0089675487",
+    "nis": "13572",
+    "name": "HANNY AMANDA SERLIA",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071833013",
+    "nisn": "0071833013",
+    "nis": "13583",
+    "name": "INDAH AZZAHRA",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082424705",
+    "nisn": "0082424705",
+    "nis": "13588",
+    "name": "INTAN KURNIA RAMADHANI",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0079291319",
+    "nisn": "0079291319",
+    "nis": "13616",
+    "name": "M SAID AMRULLAH",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0077090721",
+    "nisn": "0077090721",
+    "nis": "13624",
+    "name": "M. JASSON AQSHAL FALAH",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085108487",
+    "nisn": "0085108487",
+    "nis": "13639",
+    "name": "MELLY DWI ANGGRAINI",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081247210",
+    "nisn": "0081247210",
+    "nis": "13644",
+    "name": "MUHAMMAD ABIYU FADHIL WAHID",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081671651",
+    "nisn": "0081671651",
+    "nis": "13646",
+    "name": "MUHAMMAD BIMA ALAMSYAH",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087227900",
+    "nisn": "0087227900",
+    "nis": "13654",
+    "name": "MUHAMMAD PATHI ASIDDIQI",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0072307240",
+    "nisn": "0072307240",
+    "nis": "13663",
+    "name": "NABIL RAMADHAN",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084957492",
+    "nisn": "0084957492",
+    "nis": "13687",
+    "name": "NURUL ARNI FADILLAH",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076140030",
+    "nisn": "0076140030",
+    "nis": "13688",
+    "name": "NYOMAN GALANG REDIKA ENDATAMA",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087847257",
+    "nisn": "0087847257",
+    "nis": "13691",
+    "name": "OLIVIA CLARA CALLISTA",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088159794",
+    "nisn": "0088159794",
+    "nis": "13699",
+    "name": "RAFI FAIRUZ ZAKI",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084886733",
+    "nisn": "0084886733",
+    "nis": "13714",
+    "name": "REVA MARISKA",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085055323",
+    "nisn": "0085055323",
+    "nis": "13719",
+    "name": "RIA DATUN NIMAH",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081654578",
+    "nisn": "0081654578",
+    "nis": "13725",
+    "name": "RISNA SUCI MENTARI",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081510587",
+    "nisn": "0081510587",
+    "nis": "13731",
+    "name": "RIZKY PRATAMA",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082222419",
+    "nisn": "0082222419",
+    "nis": "13737",
+    "name": "SAINA FALEL",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087484089",
+    "nisn": "0087484089",
+    "nis": "13750",
+    "name": "SHAHNAZ KHALISA PAHLEVI",
+    "class": "XII.7",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082407059",
+    "nisn": "0082407059",
+    "nis": "13784",
+    "name": "YUNITA PRASASTIA",
+    "class": "XII.7",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081533436",
+    "nisn": "0081533436",
+    "nis": "13437",
+    "name": "ADINDA TRI WAHYUNI",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085908342",
+    "nisn": "0085908342",
+    "nis": "13455",
+    "name": "ALWANTA ABDUL AZIZ",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083143877",
+    "nisn": "0083143877",
+    "nis": "13463",
+    "name": "ARDIANSYAH ALFALAH",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082316040",
+    "nisn": "0082316040",
+    "nis": "13471",
+    "name": "ARYA MEICA PRATAMA",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0085552980",
+    "nisn": "0085552980",
+    "nis": "13472",
+    "name": "ASNA ZAHRA ATIKA",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082551602",
+    "nisn": "0082551602",
+    "nis": "13486",
+    "name": "BIMA SURYA BASKARA",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086432757",
+    "nisn": "0086432757",
+    "nis": "13497",
+    "name": "CICILIA NADIA INDAH SAPUTRI",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085310236",
+    "nisn": "0085310236",
+    "nis": "13513",
+    "name": "DIAN OKTAVIA",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083369798",
+    "nisn": "0083369798",
+    "nis": "13522",
+    "name": "DRESYLDA FRESYARI",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087795636",
+    "nisn": "0087795636",
+    "nis": "13532",
+    "name": "EXEL PANJI IRAWAN",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0077770436",
+    "nisn": "0077770436",
+    "nis": "13548",
+    "name": "FILIPUS KRISTIAN PERSI",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089541303",
+    "nisn": "0089541303",
+    "nis": "13552",
+    "name": "FIRANDA DELA CITRA",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087974222",
+    "nisn": "0087974222",
+    "nis": "13566",
+    "name": "GUSTIAR HERMAWAN",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089434895",
+    "nisn": "0089434895",
+    "nis": "13581",
+    "name": "IMELDA LIZA ALENTA",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0073766001",
+    "nisn": "0073766001",
+    "nis": "13589",
+    "name": "INTAN RAMADANI",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084263743",
+    "nisn": "0084263743",
+    "nis": "13603",
+    "name": "KEYSA BELA",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086499306",
+    "nisn": "0086499306",
+    "nis": "13604",
+    "name": "KHARYSSA PERMATASARI",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088348368",
+    "nisn": "0088348368",
+    "nis": "13605",
+    "name": "KHAYRA IRSANDA PUTRI",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074869466",
+    "nisn": "0074869466",
+    "nis": "13606",
+    "name": "KHESYA LANOVA AROSSYADHA",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084723141",
+    "nisn": "0084723141",
+    "nis": "13629",
+    "name": "MADE LEYON ARDIANTARA",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086609933",
+    "nisn": "0086609933",
+    "nis": "13649",
+    "name": "MUHAMMAD FADLAN ADZAM",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082862676",
+    "nisn": "0082862676",
+    "nis": "13656",
+    "name": "MUHAMMAD RIFKY PERDANO",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0077540545",
+    "nisn": "0077540545",
+    "nis": "13657",
+    "name": "MUHAMMAD RONI DARMAWAN",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076276646",
+    "nisn": "0076276646",
+    "nis": "13660",
+    "name": "MUTIA NEZZA ANJANI",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0092379178",
+    "nisn": "0092379178",
+    "nis": "13684",
+    "name": "NOVA LIZA AZAHRA",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071517339",
+    "nisn": "0071517339",
+    "nis": "13693",
+    "name": "OVILIA LORENZA",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085696992",
+    "nisn": "0085696992",
+    "nis": "13701",
+    "name": "RAFLY SETYA HERLAMBANG",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087436576",
+    "nisn": "0087436576",
+    "nis": "13713",
+    "name": "RENO ABYAN SAKA",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0087661588",
+    "nisn": "0087661588",
+    "nis": "14198",
+    "name": "REYFALDO MARA",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076759708",
+    "nisn": "0076759708",
+    "nis": "13726",
+    "name": "RISQI RAMADANI",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076739728",
+    "nisn": "0076739728",
+    "nis": "13736",
+    "name": "SAFIRA YULIANTI",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082676810",
+    "nisn": "0082676810",
+    "nis": "13743",
+    "name": "SEKAR AYU CAHYA SALSYABILLA",
+    "class": "XII.8",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0077620515",
+    "nisn": "0077620515",
+    "nis": "13745",
+    "name": "SELLA RAHMAWATI",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086725604",
+    "nisn": "0086725604",
+    "nis": "13761",
+    "name": "SURYO PRAKOSO",
+    "class": "XII.8",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085855944",
+    "nisn": "0085855944",
+    "nis": "13439",
+    "name": "ADITIA FARHAN",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087806872",
+    "nisn": "0087806872",
+    "nis": "13441",
+    "name": "AFRIDA ZAHRA",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083712348",
+    "nisn": "0083712348",
+    "nis": "13457",
+    "name": "AMANDA NIZAR ZULEIKA",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087916398",
+    "nisn": "0087916398",
+    "nis": "13473",
+    "name": "ASTA RIZKIANA",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0079651518",
+    "nisn": "0079651518",
+    "nis": "13476",
+    "name": "ATIKA RAHMA PRASANTI",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089640880",
+    "nisn": "0089640880",
+    "nis": "13481",
+    "name": "AZZAHRA RAHMADANI",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076016174",
+    "nisn": "0076016174",
+    "nis": "13484",
+    "name": "BILGIS AULIA SETIA RAMADHANI",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083257295",
+    "nisn": "0083257295",
+    "nis": "13517",
+    "name": "DISCA YULIANI",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074074661",
+    "nisn": "0074074661",
+    "nis": "13518",
+    "name": "DISTA ATHA SARI",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082134490",
+    "nisn": "0082134490",
+    "nis": "13527",
+    "name": "ELSA SABILA",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0077256295",
+    "nisn": "0077256295",
+    "nis": "13533",
+    "name": "FA'ALIF",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085640784",
+    "nisn": "0085640784",
+    "nis": "13547",
+    "name": "FHIRANDA",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084264539",
+    "nisn": "0084264539",
+    "nis": "13551",
+    "name": "FIORENZA ELYSIA",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084881240",
+    "nisn": "0084881240",
+    "nis": "13555",
+    "name": "FIRNAYA MAHARANI",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0079031391",
+    "nisn": "0079031391",
+    "nis": "13558",
+    "name": "G.ANJANI",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087739651",
+    "nisn": "0087739651",
+    "nis": "13567",
+    "name": "HAFIDZ SUBHAN JAKOP",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089848462",
+    "nisn": "0089848462",
+    "nis": "13592",
+    "name": "JELITA RAHIM",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089413653",
+    "nisn": "0089413653",
+    "nis": "13594",
+    "name": "JENY AZAHRA",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089383003",
+    "nisn": "0089383003",
+    "nis": "13596",
+    "name": "JESIKA JAYA LOVA",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083152140",
+    "nisn": "0083152140",
+    "nis": "13597",
+    "name": "KAELA PUSPITASARI",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082430181",
+    "nisn": "0082430181",
+    "nis": "13630",
+    "name": "MADE NISA VIOLA AGUSTIN",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089962972",
+    "nisn": "0089962972",
+    "nis": "13637",
+    "name": "MEILINDA",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076603789",
+    "nisn": "0076603789",
+    "nis": "13659",
+    "name": "MUTHYA TIRTHA SEPTARIANDRA",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088477435",
+    "nisn": "0088477435",
+    "nis": "13673",
+    "name": "NAJWA LUTFI SALSABILA",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081734805",
+    "nisn": "0081734805",
+    "nis": "13674",
+    "name": "NASYA ALYATATYA",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085569255",
+    "nisn": "0085569255",
+    "nis": "13675",
+    "name": "NAUFA AZMI AFIFAH",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088514773",
+    "nisn": "0088514773",
+    "nis": "13681",
+    "name": "NILUH FEBRITA WIDYAMURTI",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0075810934",
+    "nisn": "0075810934",
+    "nis": "13712",
+    "name": "REIDA ANATASYA",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083401114",
+    "nisn": "0083401114",
+    "nis": "13717",
+    "name": "REZSY RAHMADHINI",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0083585731",
+    "nisn": "0083585731",
+    "nis": "13729",
+    "name": "RIZKA JULIARINDA",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084604845",
+    "nisn": "0084604845",
+    "nis": "13749",
+    "name": "SHAFA SALSABILA JULIANCY",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0081289259",
+    "nisn": "0081289259",
+    "nis": "13775",
+    "name": "VIRGA LEVIANA",
+    "class": "XII.9",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086108386",
+    "nisn": "0086108386",
+    "nis": "13777",
+    "name": "WAYAN ARNESTA",
+    "class": "XII.9",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084529876",
+    "nisn": "0084529876",
+    "nis": "13443",
+    "name": "AGUNG FEBRIAN",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087986037",
+    "nisn": "0087986037",
+    "nis": "14199",
+    "name": "ADLIZAH AGUSTAF",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082919212",
+    "nisn": "0082919212",
+    "nis": "13449",
+    "name": "AKBAR LAKSAMANA SWARSA",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087577450",
+    "nisn": "0087577450",
+    "nis": "13459",
+    "name": "ANGGITA FEBIANI",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084474528",
+    "nisn": "0084474528",
+    "nis": "13467",
+    "name": "ARSYANA NIZAR",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089011564",
+    "nisn": "0089011564",
+    "nis": "13480",
+    "name": "AZHAR EXCELLENT",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084779323",
+    "nisn": "0084779323",
+    "nis": "13491",
+    "name": "CAHYO SURYA DELAMO",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081528750",
+    "nisn": "0081528750",
+    "nis": "13515",
+    "name": "DIMAS RAMADHAN",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0074313372",
+    "nisn": "0074313372",
+    "nis": "13519",
+    "name": "DIVA ALDIA RAHMADANI",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088150760",
+    "nisn": "0088150760",
+    "nis": "13521",
+    "name": "DONI ARYA DINATA",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0085482141",
+    "nisn": "0085482141",
+    "nis": "13531",
+    "name": "EVRIEL ERALITA",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071508594",
+    "nisn": "0071508594",
+    "nis": "13535",
+    "name": "FAKHRUDDIN",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0071078867",
+    "nisn": "0071078867",
+    "nis": "13541",
+    "name": "FATHUR NDIKA ASTYAWAN",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0081610464",
+    "nisn": "0081610464",
+    "nis": "13559",
+    "name": "GALIH JAGA PERKASA",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082512268",
+    "nisn": "0082512268",
+    "nis": "13561",
+    "name": "GIAN DRAJAT BENING",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086279122",
+    "nisn": "0086279122",
+    "nis": "13584",
+    "name": "INDAH KIRANIA WIJAYA",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0084555400",
+    "nisn": "0084555400",
+    "nis": "13590",
+    "name": "JAVA'S SATRIO",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0073766597",
+    "nisn": "0073766597",
+    "nis": "13598",
+    "name": "KAYLA WIDYADHANA ALEA CASTA",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081883135",
+    "nisn": "0081883135",
+    "nis": "13607",
+    "name": "KHEYSA PUTRI",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086174648",
+    "nisn": "0086174648",
+    "nis": "13613",
+    "name": "LUCKY ANANDA DICHA",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0088751169",
+    "nisn": "0088751169",
+    "nis": "13615",
+    "name": "M KIKI FAREL",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0081120816",
+    "nisn": "0081120816",
+    "nis": "13643",
+    "name": "MUHAMMAD ABDILLAH",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0086994864",
+    "nisn": "0086994864",
+    "nis": "13648",
+    "name": "MUHAMMAD DIMAS BACHTIAR",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089676228",
+    "nisn": "0089676228",
+    "nis": "13655",
+    "name": "MUHAMMAD RIFKI AZIZ",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087060627",
+    "nisn": "0087060627",
+    "nis": "13667",
+    "name": "NABILLA YONALITA",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0087464004",
+    "nisn": "0087464004",
+    "nis": "13698",
+    "name": "RAFFY IRWANSAH",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0079604596",
+    "nisn": "0079604596",
+    "nis": "13705",
+    "name": "RAMADHAN FILAREAL HARTAWAN",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0079450284",
+    "nisn": "0079450284",
+    "nis": "13716",
+    "name": "REVITA BERNATA SARI",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0076519225",
+    "nisn": "0076519225",
+    "nis": "13723",
+    "name": "RISKA KRISTIANA DEWI",
+    "class": "XII.10",
+    "isEligible": false,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0077385237",
+    "nisn": "0077385237",
+    "nis": "13727",
+    "name": "RISTI ASMI NURLIA",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0085241351",
+    "nisn": "0085241351",
+    "nis": "13732",
+    "name": "RIZQI FAUZAN",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0082905881",
+    "nisn": "0082905881",
+    "nis": "13748",
+    "name": "SHABIKA AUBINAFA",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0073092331",
+    "nisn": "0073092331",
+    "nis": "13772",
+    "name": "TRI ANDUAN",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": "proceed",
+    "reason": null
+  },
+  {
+    "id": "0083395326",
+    "nisn": "0083395326",
+    "nis": "13773",
+    "name": "TRISNO HADI PUTRANTO",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0078016925",
+    "nisn": "0078016925",
+    "nis": "13779",
+    "name": "WAYAN CELLA ANDINI",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  },
+  {
+    "id": "0089673520",
+    "nisn": "0089673520",
+    "nis": "13783",
+    "name": "YOSI FITRI AZZAHRA",
+    "class": "XII.10",
+    "isEligible": true,
+    "snbpStatus": null,
+    "reason": null
+  }
+]
